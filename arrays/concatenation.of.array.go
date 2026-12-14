@@ -16,3 +16,7 @@ func getConcatenation(nums []int) []int{
 	}
 	return ans
 }
+
+// calculate the array length
+//create a new array twice the size of the original array length
+//traverse the new array and fill the indices i , i+n with values read in a single pass of the original array
